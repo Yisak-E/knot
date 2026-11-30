@@ -990,3 +990,11 @@ pre {
     overflow: visible;
   }
 }
+
+.prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
