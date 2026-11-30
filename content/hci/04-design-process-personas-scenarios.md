@@ -28,8 +28,8 @@ sort: 4
 
 | Activity | Purpose | Typical outputs |
 |---|---|---|
-| **Understanding** | What do people need? What are the requirements? | PACT analysis, stories, personas, requirements (FR/NFR) |
-| **Design** | **Conceptual** design (what the system does, its objects and actions) and **physical** design (how it looks and behaves) | Conceptual model, metaphor, design language, use cases |
+| **Understanding** | What do people need? What are the requirements? | PACT analysis, stories, personas, requirements |
+| **Design** | **Conceptual** design (what the system does) and **physical** design (how it looks and behaves) | Design ideas, use cases |
 | **Envisionment** | Make ideas visible and concrete | Sketches, storyboards, concrete scenarios, wireframes, prototypes |
 | **Evaluation** | Check designs with experts and users | Heuristic evaluation, usability tests, experiments |
 
