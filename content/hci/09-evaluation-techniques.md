@@ -1,11 +1,11 @@
 ---
 title: "Ch 10 / Dix Ch 9 — Evaluation Techniques"
-summary: Goals of evaluation; expert-based methods (cognitive walkthrough, heuristic evaluation, review-based, model-based/GOMS); participant-based methods — lab vs field studies, observational methods (think aloud, cooperative evaluation, protocol analysis, automated analysis, post-task walkthrough), query techniques (interviews, questionnaires), physiological methods (eye tracking, GSR, EMG, EEG) — data analytics and A/B testing, and the seven factors for choosing a method.
-tags: [chapter-10, evaluation, cognitive-walkthrough, think-aloud, lab-vs-field, eye-tracking, analytics]
-sort: 10
+summary: Goals of evaluation; expert-based methods (cognitive walkthrough, heuristic evaluation, review-based, model-based/GOMS); participant-based methods — lab vs field studies, observational methods (think aloud, cooperative evaluation, protocol analysis, automated analysis, post-task walkthrough), query techniques (interviews, questionnaires), physiological methods (eye tracking, GSR, EMG, EEG) and the seven factors for choosing a method.
+tags: [chapter-10, evaluation, cognitive-walkthrough, think-aloud, lab-vs-field, eye-tracking]
+sort: 9
 ---
 
-*Week 13 slides (Dix et al. Chapter 9, Evaluation techniques) plus Benyon Ch 10. The data-analytics section follows the textbook (no slides uploaded).*
+*Week 13 slides (Dix et al. Chapter 9, Evaluation techniques).*
 
 ## What Is Evaluation?
 
@@ -130,17 +130,6 @@ sort: 10
 - **EEG** — electroencephalogram (brain activity).
 - ❌ Hard to interpret; more research needed.
 
-## Data Analytics (textbook)
-
-**Definition:** **data analytics** evaluates live systems from **automatically logged data** about real use at scale (e.g. Google Analytics, app analytics).
-
-- **Metrics:** visits/sessions, unique users, page views, **bounce rate**, time on page, **conversion rate**, funnels (where users drop out), click maps.
-- **A/B testing:** randomly show two versions to different users and compare a metric (e.g. checkout completion) — an online **between-subjects experiment**.
-- ✅ Real users, real context, huge samples, objective, cheap once set up.
-- ❌ Shows **what** happens, not **why** → combine with interviews or usability tests; privacy and consent issues.
-
-**Example:** CampusEats analytics show 40 % of users abandon the payment page → run a usability test to find out why, then A/B test a simpler payment screen.
-
 ## Choosing an Evaluation Method
 
 | Factor | Options |
@@ -193,8 +182,3 @@ Stage in process, style (lab/field), objectivity, type of measures, level of inf
 
 </details>
 
-<details><summary>What is the main weakness of analytics and how do you compensate?</summary>
-
-It shows what users do but not why; combine it with qualitative methods such as interviews or think-aloud tests.
-
-</details>

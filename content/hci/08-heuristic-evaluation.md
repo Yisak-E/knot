@@ -2,7 +2,7 @@
 title: "Week 10 — Heuristic Evaluation and Nielsen's Ten Heuristics"
 summary: What heuristic evaluation is (expert, discount inspection), how many evaluators and how to run it, Nielsen's ten heuristics each with meaning, good and bad examples, severity ratings and the Heuristic Evaluation Workbook format, plus a fully worked exam answer evaluating the Microsoft Word Home screen.
 tags: [week-10, heuristic-evaluation, nielsen, usability-inspection, severity, ms-word]
-sort: 9
+sort: 8
 ---
 
 *Week 10 slides (Heuristic Evaluation) with Nielsen's "How to Conduct a Heuristic Evaluation" and his Heuristic Evaluation Workbook. This is Q4 (5 marks).*

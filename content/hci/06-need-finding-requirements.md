@@ -1,47 +1,11 @@
 ---
-title: "Ch 7 — Understanding: Need Finding and Requirements"
-summary: What requirements are (functional vs non-functional, MoSCoW, documenting), and the techniques for understanding people and their activities in context — interviews, questionnaires (Likert, semantic differential, SUS/QUIS/SUMI, design tips), crowdsourcing, card sorting, focus groups, brainstorming, observation, artefact collection, benchmarking and log analysis — with a comparison of when to use each.
-tags: [chapter-7, requirements, functional, non-functional, interviews, questionnaires, card-sorting, observation]
+title: "Ch 7 — Understanding: Need Finding Techniques"
+summary: The techniques for understanding people and their activities in context — interviews, questionnaires (Likert, semantic differential, SUS/QUIS/SUMI, design tips), crowdsourcing, card sorting, focus groups, brainstorming, observation, artefact collection, benchmarking and log analysis — with a comparison of when to use each.
+tags: [chapter-7, need-finding, questionnaires, card-sorting, observation]
 sort: 6
 ---
 
-*Chapter 7 (Benyon), Need finding Part 2 slides. Part 1 (requirements and interviews) was not uploaded, so that section follows the textbook (marked "textbook").*
-
-## What Are Requirements? (textbook)
-
-**Definition:** a **requirement** is something the product **must do** or a **quality it must have**. Understanding (need finding) produces the requirements that design must satisfy.
-
-**Functional vs non-functional requirements**
-
-| | Functional (FR) | Non-functional (NFR) |
-|---|---|---|
-| **Describes** | **What** the system must do — functions, data, behaviour | **How well** — qualities and constraints |
-| **Test** | "The system shall…" + an action | "The system shall be…" + a quality |
-| **Examples (CampusEats)** | Users can reorder a previous meal; the system sends a notification when the order is ready; the manager can edit prices | Order screen loads in < 2 s; usable by a first-time user without help; meets WCAG AA contrast; payment data encrypted; works on iOS and Android |
-| **Categories** | Functions, data | Usability, performance, security, reliability, look and feel, legal, cultural |
-
-**Prioritising — MoSCoW:** **M**ust have · **S**hould have · **C**ould have · **W**on't have this time.
-
-**Documenting:** a **requirements specification** (e.g. the Volere template: ID, description, rationale, source, **fit criterion** = how to test it, priority), supported by scenarios, personas and illustrations.
-
-**In conclusion:** a good requirement is specific and testable — "fast" is not a requirement; "< 2 seconds" is.
-
-## Interviews (textbook)
-
-**Definition:** a one-to-one conversation to learn about people's activities, goals and problems.
-
-| Type | Description | Best for |
-|---|---|---|
-| **Structured** | Fixed questions in fixed order | Comparing many people |
-| **Semi-structured** | Prepared topics, free to follow up | Most requirements work |
-| **Unstructured** | Open conversation | Early exploration |
-| **Contextual interview** | Interview **in the person's place of work/use**, with artefacts at hand — "Can you show me how you do that?" | Seeing real practice |
-
-- ✅ Flexible, explores issues deeply, finds unexpected problems.
-- ❌ Time-consuming, subjective, people say what they *think* they do (hence observation).
-- Stop interviewing when **no new information** appears.
-
-**In conclusion:** interviews give depth, but should be combined with observation.
+*Chapter 7 (Benyon), Need finding Part 2 slides.*
 
 ## Questionnaires
 
@@ -159,12 +123,6 @@ sort: 6
 **In conclusion:** combine asking (interviews, questionnaires), watching (observation, logs) and collecting (artefacts, benchmarks).
 
 ## Self-test
-
-<details><summary>Functional vs non-functional requirement — define and give one example of each.</summary>
-
-FR = what the system must do ("The user can reorder a previous meal"). NFR = a quality or constraint ("The menu loads in under 2 seconds"; "usable without training").
-
-</details>
 
 <details><summary>When is an interview better than a questionnaire?</summary>
 

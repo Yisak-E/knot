@@ -2,7 +2,7 @@
 title: "Mock Final Exam with Model Answers (30 marks)"
 summary: A full practice paper in the exact final-exam structure — 16 MCQs, 4 definitions, 3 short essays + 1 comparison, a heuristic evaluation, a PACT + persona case study (campus library room booking) and a scenario + experiment question (clinic check-in kiosk) — with model answers hidden until you click.
 tags: [mock-exam, practice, answers, exam-prep]
-sort: 12
+sort: 11
 ---
 
 *Practice paper written for revision (not an official past paper). Try each question first, then click to reveal the model answer.*
@@ -93,9 +93,9 @@ sort: 12
 
 </details>
 
-<details><summary>15. "The system shall load the menu in under 2 seconds" is a: (a) Functional requirement (b) Non-functional requirement (c) Use case (d) Persona</summary>
+<details><summary>15. In which method do both the user and the evaluator ask each other questions? (a) Think aloud (b) Cooperative evaluation (c) Protocol analysis (d) GOMS</summary>
 
-**(b) Non-functional requirement** (performance).
+**(b) Cooperative evaluation.**
 
 </details>
 

@@ -2,7 +2,7 @@
 title: "Dix Ch 9 — Empirical Methods: Experimental Evaluation"
 summary: Controlled experiments — subjects, independent and dependent variables, hypotheses and the null hypothesis, within- vs between-subjects design (learning effects, counterbalancing), choosing parametric vs non-parametric tests (t-test, ANOVA, Mann-Whitney, Wilcoxon, chi-square), the icon-design example, group studies — and two fully filled exam experiment tables.
 tags: [dix-ch9, experiment, variables, hypothesis, within-subjects, between-subjects, statistics, exam-table]
-sort: 11
+sort: 10
 ---
 
 *Dix et al. Chapter 9 (Evaluating implementations: experimental evaluation). This is Q6 B (3 marks): fill the experiment table with details **and** justifications.*

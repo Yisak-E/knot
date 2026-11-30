@@ -1,65 +1,11 @@
 ---
-title: "Ch 5 — Accessibility, Usability, Acceptability and the 12 Design Principles"
-summary: The three goals of good design (accessible, usable, acceptable), then Benyon's twelve design principles grouped as learnable, effective and accommodating — visibility, consistency, familiarity, affordance, navigation, control, feedback, recovery, constraints, flexibility, style, conviviality — with examples and how they apply to Windows, websites, mobiles and ubiquitous computing.
-tags: [chapter-5, usability, accessibility, acceptability, design-principles, affordance]
+title: "Ch 5 — The 12 Design Principles"
+summary: Benyon's twelve design principles grouped as learnable, effective and accommodating — visibility, consistency, familiarity, affordance, navigation, control, feedback, recovery, constraints, flexibility, style, conviviality — with examples and how they apply to Windows, websites, mobiles and ubiquitous computing.
+tags: [chapter-5, design-principles, affordance, consistency, feedback]
 sort: 5
 ---
 
-*Chapter 5 (Benyon). The design-principles section follows the lecture slides; accessibility, usability and acceptability were not in the uploaded slides, so that part follows the textbook (marked "textbook").*
-
-## Accessibility (textbook)
-
-**Definition:** **accessibility** is about **removing the barriers** that would otherwise exclude some people from using a system at all.
-
-**Barriers to access**
-
-| Barrier | Example |
-|---|---|
-| **Physical** | Small buttons for people with tremors; screen-only output for blind users |
-| **Conceptual** | Jargon, complex mental models |
-| **Economic** | Expensive devices or data plans |
-| **Cultural** | Wrong metaphors, symbols or language for the culture |
-| **Social** | Design assumes a social setting people are not part of |
-
-**How to design for accessibility**
-- **Universal design / design for all:** design so the widest range of people can use it (equitable, flexible, simple and intuitive, perceptible information, tolerance for error, low physical effort, appropriate size and space).
-- **Inclusive design:** design with excluded groups, not just for them.
-- **Guidelines and law:** W3C **WCAG** (alt text, captions, contrast, keyboard access); disability laws in many countries.
-
-**Example:** a voice-over screen reader, captions on videos, and high-contrast mode make an app usable by people with vision or hearing impairments — and also help everyone in bright sun or noisy places.
-
-**In conclusion:** accessibility comes first — a system cannot be usable for someone who cannot access it.
-
-## Usability (textbook)
-
-**Definition:** **usability** is the quality of the interaction — how **efficiently, effectively, safely and easily** people can do their activities. ISO 9241-11: **effectiveness, efficiency and satisfaction** in a specified context of use.
-
-**A highly usable system is**
-1. **Efficient** — people do things with the right amount of effort.
-2. **Effective** — it has the right functions and content (utility).
-3. **Easy to learn** and easy to remember.
-4. **Safe** — usable in all contexts, with protection from errors.
-5. **High utility** — does what people want.
-
-**How it is measured:** time to complete tasks, number of errors, time to become competent, satisfaction ratings (e.g. SUS questionnaire).
-
-**In conclusion:** usability is about the balance between the four PACT elements: the right technology for these people doing these activities in these contexts.
-
-## Acceptability (textbook)
-
-**Definition:** **acceptability** is about fitting technologies into people's lives — whether people **will** use it, given their context and values.
-
-**Five aspects**
-
-| Aspect | Question | Example |
-|---|---|---|
-| **Political** | Is it ethical and fair? Does it change power? | Workplace monitoring software |
-| **Convenience** | Is it intrusive or annoying? | Too many push notifications |
-| **Cultural and social habits** | Does it fit norms? | Phone ringing in a mosque or cinema; speaking to a voice assistant in public |
-| **Usefulness** | Does it go beyond usability to be genuinely useful? | A beautiful app nobody needs |
-| **Economic** | Is it worth the cost? | Subscription price vs benefit |
-
-**In conclusion:** a system can be accessible and usable and still fail if people find it unacceptable.
+*Chapter 5 (Benyon), Design principles slides.*
 
 ## Design Principles and Patterns
 
@@ -178,12 +124,6 @@ Visibility: it is clear what can be done and how. Observability: it is easy to r
 <details><summary>What is affordance? Give an example of good and poor affordance.</summary>
 
 The (perceived) properties of a thing that suggest how it can be used. Good: a raised button that looks pressable. Poor: links styled as plain text, or a door with a pull handle that must be pushed.
-
-</details>
-
-<details><summary>Name the five aspects of acceptability.</summary>
-
-Political, convenience, cultural and social habits, usefulness, economic.
 
 </details>
 

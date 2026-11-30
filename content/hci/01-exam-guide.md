@@ -29,12 +29,11 @@ sort: 1
 | The human: perception, Gestalt, memory | Dix Ch 1 | [02](/hci/ux-and-the-human) |
 | PACT framework | Ch 2 | [03](/hci/pact-framework) |
 | Human-centred UX design process, personas, scenarios | Ch 3 | [04](/hci/design-process-personas-scenarios) |
-| Accessibility, usability, acceptability, design principles | Ch 5 | [05](/hci/usability-and-design-principles) |
-| Need finding: requirements (FR vs NFR) and techniques | Ch 7 | [06](/hci/need-finding-requirements) |
+| Design principles | Ch 5 | [05](/hci/usability-and-design-principles) |
+| Need finding: techniques for understanding people | Ch 7 | [06](/hci/need-finding-requirements) |
 | Envisionment and prototyping | Ch 8 | [07](/hci/envisionment-prototyping) |
-| Design: conceptual vs physical, metaphor, object–action, use cases | Ch 9 | [08](/hci/conceptual-physical-design) |
-| Evaluation: expert-based, participant-based, analytics | Ch 10 + Dix Ch 9 | [09](/hci/heuristic-evaluation), [10](/hci/evaluation-techniques) |
-| Empirical methods: experimental evaluation | Dix Ch 9 | [11](/hci/experimental-evaluation) |
+| Evaluation: expert-based and participant-based | Ch 10 + Dix Ch 9 | [08](/hci/heuristic-evaluation), [09](/hci/evaluation-techniques) |
+| Empirical methods: experimental evaluation | Dix Ch 9 | [10](/hci/experimental-evaluation) |
 
 ## Q2: Definitions Most Likely to Be Asked
 
@@ -49,9 +48,7 @@ Write **one precise sentence + one example** for each (that earns the full mark)
 | **Persona** | A fictional but research-based profile of an archetypal user, with name, background and goals. | "Ali, 35, project manager" |
 | **Scenario** | A story about people undertaking activities in contexts using technologies. | Anne searching the HIC for an MP3 |
 | **Use case** | A formal description of an interaction (actor, steps, alternatives) that can be given to programmers. | "Place order" |
-| **Accessibility** | Removing barriers so that everyone, including people with disabilities, can use the system. | Screen-reader support |
 | **Usability** | How efficiently, effectively, safely and easily a system lets people do their activities. | Checkout in 3 clicks |
-| **Acceptability** | Fit of the system with the users' lives, culture, values and context (political, convenient, cultural, usefulness, economic). | Sound off in open offices |
 | **Affordance** | The (perceived) properties of a thing that suggest how it can be used. | A button looks pressable |
 | **Prototype** | A concrete but partial representation or implementation of a design. | Paper prototype |
 | **Wizard of Oz** | Prototype where a hidden human plays the part of the not-yet-built technology. | Hidden person changing TV channel on voice commands |
@@ -118,18 +115,16 @@ Use a **table with 4–5 criteria**; it is the quickest way to the full 2 marks.
 - Lo-fi vs hi-fi prototypes → [07](/hci/envisionment-prototyping#lo-fi-vs-hi-fi-prototypes)
 - Horizontal vs vertical prototype → [07](/hci/envisionment-prototyping)
 - Sketch vs prototype → [07](/hci/envisionment-prototyping)
-- Within- vs between-subjects → [11](/hci/experimental-evaluation)
-- Parametric vs non-parametric tests → [11](/hci/experimental-evaluation)
-- Lab vs field studies → [10](/hci/evaluation-techniques)
-- Expert-based vs participant-based evaluation → [10](/hci/evaluation-techniques)
-- Heuristic evaluation vs cognitive walkthrough → [10](/hci/evaluation-techniques)
+- Within- vs between-subjects → [10](/hci/experimental-evaluation)
+- Parametric vs non-parametric tests → [10](/hci/experimental-evaluation)
+- Lab vs field studies → [09](/hci/evaluation-techniques)
+- Expert-based vs participant-based evaluation → [09](/hci/evaluation-techniques)
+- Heuristic evaluation vs cognitive walkthrough → [09](/hci/evaluation-techniques)
 - Interviews vs questionnaires → [06](/hci/need-finding-requirements)
 - Open vs closed questions → [06](/hci/need-finding-requirements)
-- Functional vs non-functional requirements → [06](/hci/need-finding-requirements)
-- Conceptual vs physical design → [08](/hci/conceptual-physical-design)
 - Conceptual vs concrete scenario → [04](/hci/design-process-personas-scenarios)
 - Visibility vs observability; recognition vs recall; STM vs LTM → [02](/hci/ux-and-the-human), [05](/hci/usability-and-design-principles)
-- Think-aloud vs cooperative evaluation → [10](/hci/evaluation-techniques)
+- Think-aloud vs cooperative evaluation → [09](/hci/evaluation-techniques)
 - Human-centred vs machine-centred design → [02](/hci/ux-and-the-human)
 
 **In conclusion:** practise the [mock exam](/hci/mock-exam) under time pressure; it follows this exact structure.
